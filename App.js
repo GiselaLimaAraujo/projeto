@@ -6,7 +6,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text>Gisela Lima Paulo Araújo e Mary Anne Fonseca Dantas</Text>
-      <StatusBar style="auto"  />
+      <StatusBar style="auto"/>
     </View>
   );
 }
